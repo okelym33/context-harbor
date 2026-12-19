@@ -1,0 +1,17 @@
+{
+  "name": "context-harbor",
+  "version": "0.1.0",
+  "description": "Offline, task-focused repository context packs with explicit budgets and an audit manifest.",
+  "type": "module",
+  "bin": { "context-harbor": "src/cli.js" },
+  "exports": "./src/pack.js",
+  "files": ["src", "docs", "README.md", "README.zh-TW.md", "CONTRIBUTING.md", "CONTRIBUTING.zh-TW.md", "SECURITY.md", "SECURITY.zh-TW.md", "CHANGELOG.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/pack.js",
+    "demo": "node src/cli.js pack . --task redaction --max-chars 12000"
+  },
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "keywords": ["codex", "context", "llm", "offline", "developer-tools"]
+}
